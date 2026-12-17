@@ -94,58 +94,7 @@ Equivale a la etiqueta `ejercicio-3`.
 - El orquestador devuelve en formato de texto las notas reales de los alumnos, sin pedirle al LLM que invente datos.
 - Un JSON inválido o sin los campos esperados recibe un aviso. El modo JSON no garantiza que el modelo elija siempre la intención correcta; la lista de herramientas permitidas sigue en Java.
 
-## Git
 
-El ZIP contiene un repositorio **local** nuevo, sin remoto, con las etiquetas ya creadas:
-
-```bash
-git log --oneline --decorate
-git tag
-```
-
-Para ver los archivos de una fase sin modificar nada:
-
-```bash
-git show ejercicio-1
-git diff ejercicio-1 ejercicio-2
-git diff ejercicio-2 ejercicio-3
-```
-
-Para trabajar tú en un repositorio propio, tras terminar y probar cada ejercicio utiliza respectivamente:
-
-```bash
-git add .
-git commit -m "Ejercicio 1: capa de datos con Hibernate"
-git tag ejercicio-1
-```
-
-```bash
-git add .
-git commit -m "Ejercicio 2: chat por consola con LangChain4j"
-git tag ejercicio-2
-```
-
-```bash
-git add .
-git commit -m "Ejercicio 3: servicio orquestador de consultas de alumnos"
-git tag ejercicio-3
-```
-
-Si tu repositorio tiene un remoto configurado y la rama se llama main:
-
-```bash
-git push -u origin main
-git push origin --tags
-```
-
-## Material de clase utilizado
-
-- T5 ORM Hibernate: configuración, SessionFactory, entidades, relaciones bidireccionales, FetchType, CascadeType, HQL y transacciones.
-- HelloHibernateG1: estructura de paquetes, SessionFactoryProvider, EquipoRepository y EquipoService como referencia.
-- T3 Persistencia en archivos: Jackson y ObjectMapper.readValue.
-- T3 Interfaces Naturales e IA: Ollama local, function calling, decisiones del agente orquestador.
-- T2 Java moderno: colecciones y programación Java.
-- La API concreta de LangChain4j no está desarrollada en el temario (se usa Ollama4j como ejemplo). Se utiliza únicamente para satisfacer el enunciado, siguiendo la documentación: https://docs.langchain4j.dev/integrations/language-models/ollama/ y https://docs.langchain4j.dev/integrations/language-models/openai-compatible/.
 
 ## Estado de comprobación
 
