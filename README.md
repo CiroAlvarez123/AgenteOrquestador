@@ -93,9 +93,3 @@ Equivale a la etiqueta `ejercicio-3`.
 - AlumnoService accede al repositorio y devuelve las entidades a Java.
 - El orquestador devuelve en formato de texto las notas reales de los alumnos, sin pedirle al LLM que invente datos.
 - Un JSON inválido o sin los campos esperados recibe un aviso. El modo JSON no garantiza que el modelo elija siempre la intención correcta; la lista de herramientas permitidas sigue en Java.
-
-
-
-## Estado de comprobación
-
-Se ha comprobado el contenido de los archivos y el historial de Git. No se ha podido ejecutar Maven, MySQL ni Ollama en el entorno de creación: las salidas anteriores son ejemplos esperados, no resultados de una ejecución real. Debes probar las tres clases en IntelliJ y verificar las etiquetas antes de la entrega.
